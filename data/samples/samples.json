@@ -1,0 +1,62 @@
+{
+  "01_en_clean": {
+    "lang": "en",
+    "degradation": "clean",
+    "ground_truth": "Invoice Number 2026-0047\nTotal Amount Due: 15,480.00 EGP\nCairo International Airport, Terminal 2\nDeep Learning Systems Engineering Report\nPayment Method: Corporate Credit Card"
+  },
+  "02_en_noise": {
+    "lang": "en",
+    "degradation": "noise",
+    "ground_truth": "Invoice Number 2026-0047\nTotal Amount Due: 15,480.00 EGP\nCairo International Airport, Terminal 2\nDeep Learning Systems Engineering Report\nPayment Method: Corporate Credit Card"
+  },
+  "03_en_blur": {
+    "lang": "en",
+    "degradation": "blur",
+    "ground_truth": "Invoice Number 2026-0047\nTotal Amount Due: 15,480.00 EGP\nCairo International Airport, Terminal 2\nDeep Learning Systems Engineering Report\nPayment Method: Corporate Credit Card"
+  },
+  "04_en_rotate": {
+    "lang": "en",
+    "degradation": "rotate",
+    "ground_truth": "Invoice Number 2026-0047\nTotal Amount Due: 15,480.00 EGP\nCairo International Airport, Terminal 2\nDeep Learning Systems Engineering Report\nPayment Method: Corporate Credit Card"
+  },
+  "05_en_small": {
+    "lang": "en",
+    "degradation": "small",
+    "ground_truth": "Invoice Number 2026-0047\nTotal Amount Due: 15,480.00 EGP\nCairo International Airport, Terminal 2\nDeep Learning Systems Engineering Report\nPayment Method: Corporate Credit Card"
+  },
+  "06_ar_clean": {
+    "lang": "ar",
+    "degradation": "clean",
+    "ground_truth": "جامعة الأزهر كلية الهندسة\nتقرير المشروع النهائي لكلية الحاسبات\nالذكاء الاصطناعي وتعلم الآلة\nالقاهرة مصر الجديدة ١٥ شارع\nرقم الفاتورة ٢٠٢٦ ومبلغ ١٥٤٨٠ جنيه"
+  },
+  "07_ar_noise": {
+    "lang": "ar",
+    "degradation": "noise",
+    "ground_truth": "جامعة الأزهر كلية الهندسة\nتقرير المشروع النهائي لكلية الحاسبات\nالذكاء الاصطناعي وتعلم الآلة\nالقاهرة مصر الجديدة ١٥ شارع\nرقم الفاتورة ٢٠٢٦ ومبلغ ١٥٤٨٠ جنيه"
+  },
+  "08_ar_blur": {
+    "lang": "ar",
+    "degradation": "blur",
+    "ground_truth": "جامعة الأزهر كلية الهندسة\nتقرير المشروع النهائي لكلية الحاسبات\nالذكاء الاصطناعي وتعلم الآلة\nالقاهرة مصر الجديدة ١٥ شارع\nرقم الفاتورة ٢٠٢٦ ومبلغ ١٥٤٨٠ جنيه"
+  },
+  "09_ar_rotate": {
+    "lang": "ar",
+    "degradation": "rotate",
+    "ground_truth": "جامعة الأزهر كلية الهندسة\nتقرير المشروع النهائي لكلية الحاسبات\nالذكاء الاصطناعي وتعلم الآلة\nالقاهرة مصر الجديدة ١٥ شارع\nرقم الفاتورة ٢٠٢٦ ومبلغ ١٥٤٨٠ جنيه"
+  },
+  "10_ar_small": {
+    "lang": "ar",
+    "degradation": "small",
+    "ground_truth": "جامعة الأزهر كلية الهندسة\nتقرير المشروع النهائي لكلية الحاسبات\nالذكاء الاصطناعي وتعلم الآلة\nالقاهرة مصر الجديدة ١٥ شارع\nرقم الفاتورة ٢٠٢٦ ومبلغ ١٥٤٨٠ جنيه"
+  },
+  "11_mixed_clean": {
+    "lang": "mixed",
+    "degradation": "clean",
+    "ground_truth": "Al-Azhar University كلية الهندسة\nAI Engineer المهندس فاريد محمد"
+  },
+  "12_mixed_rotate": {
+    "lang": "mixed",
+    "degradation": "rotate",
+    "ground_truth": "Al-Azhar University كلية الهندسة\nAI Engineer المهندس فاريد محمد"
+  }
+}

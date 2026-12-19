@@ -1,0 +1,8 @@
+easyocr>=1.7
+opencv-python-headless>=4.8
+numpy>=1.24
+Pillow>=10.0
+arabic-reshaper>=3.0
+python-bidi>=0.4
+gradio>=4.0
+pytest>=7.0  # dev
