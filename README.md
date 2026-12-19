@@ -1,9 +1,9 @@
 # OCR Pipeline — Bilingual (Arabic + English)
 
-A production-minded OCR pipeline that extracts text from photos and scans in
-**Arabic, English, and mixed bilingual documents**, with OpenCV preprocessing
-(denoising, deskewing, conditional upscaling) and automatic output-direction
-fixing for the Arabic recognition model.
+An OCR pipeline for photos and scans in **Arabic, English, and mixed
+bilingual documents** — OpenCV preprocessing (denoising, deskewing,
+conditional upscaling) plus automatic output-direction fixing for the
+Arabic recognition model.
 
 Built with **EasyOCR + OpenCV** — no cloud APIs.
 
@@ -35,7 +35,7 @@ This repo handles all three, and the benchmark measures every trade-off.
 Character Error Rate (lower = better). Full per-sample table:
 [`results/benchmark.md`](results/benchmark.md).
 
-**What the numbers say:**
+What the numbers say:
 
 - English on degraded scans improves **3.1×** with preprocessing — the
   deskew stage recovers a 4° rotation from CER 0.44 → 0.03.
